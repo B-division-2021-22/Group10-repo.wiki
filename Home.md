@@ -1,0 +1,7 @@
+NEED STATEMENT 
+
+QUESTION AND ANSWERS
+
+|SRNO|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
+|----|---------|-------|----------|--------|----------|
+
