@@ -23,3 +23,7 @@ Table 2:Observation from literature survey
 |2|Cost|Around 3000-3500|
 |3|Materials to be used|Materials used should sustanable|
 |4|Machine Design|The machine should be user friendly|
+## 1.3 Identifying Client's Objective
+|SI.No|Objective|
+|-----|---------|
+|1|
