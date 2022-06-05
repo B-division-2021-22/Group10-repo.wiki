@@ -15,3 +15,11 @@ Farmer wants a machine to sow seeds and sprinkle water automatically and autonom
 |10|What should be the weight of the machine?|About 3-4 kg|Constraint|
 |11|What should be the range of operating the machine?|Around 10mtrs|Constraint|
 |12|What should be the capacity of storing seeds in machine?|Approximately 1-1.5kg|Constraint|
+## 1.2 BASIC SURVEY AND REQUIREMENTS
+Table 2:Observation from literature survey
+|SI.No|Observation from surveys|Requirements|
+|-----|------------------------|------------|
+|1|Weight of the machine|It should be easy to carry and portable|
+|2|Cost|Around 3000-3500|
+|3|Materials to be used|Materials used should sustanable|
+|4|Machine Design|The machine should be user friendly|
