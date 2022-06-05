@@ -1,4 +1,4 @@
-#2.1 Functions
+##2.1 Functions
 |SI.NO|Functions|
 |-----|---------|
 |1|Carry/Hold the seeds|
