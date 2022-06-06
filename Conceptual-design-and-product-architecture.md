@@ -15,6 +15,7 @@
 
 
 
+
 ## 2.5 Establishing means Morphological chart
 |Sr.no|Sub functions|Mean 1|Mean 2|Mean 3|
 |-----|-------------|------|------|------|
