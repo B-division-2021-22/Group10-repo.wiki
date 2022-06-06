@@ -12,10 +12,9 @@
 ## 2.3 Function Clustering
 |![WhatsApp Image 2022-06-05 at 6 23 12 PM](https://user-images.githubusercontent.com/105427364/172051381-4de19387-4f25-4ca1-b8d3-9d2011307b56.jpeg)|
 ## 2.4 Sub Systems Identified
-
-
-
-
+1. Cultivator unit
+2. Seed storing unit
+3. User interface unit
 ## 2.5 Establishing means Morphological chart
 |Sr.no|Sub functions|Mean 1|Mean 2|Mean 3|
 |-----|-------------|------|------|------|
