@@ -10,7 +10,7 @@ Farmers require a seed sowing machine which sows seeds at a certain depth and in
 |5|Do you want battery based or solar based machine?|Battery based sowing machine|Objective|
 |6|How do you want your seeds to be sowed?|it should sow the seeds at desired depth|Function|
 |7|How should we design the machine?|It should be able to sow the seeds of different size and shape|Function|
-|8|What should be the size of the machine?|About 2-3 ft|Constraint|
+|8|What should be the size of the machine?|About 2 ft x 3 ft|Constraint|
 |9|What is the budget of the seed sowing machine?|within 5000|Constraint|
 |10|What should be the weight of the machine?|About 3-4 kg|Constraint|
 |11|What should be the range of operating the machine?|Around 10mtrs|Constraint|
@@ -40,7 +40,7 @@ Design a manual seed sowing machine,it should sow the seeds in straight pattern,
 |3|Machine should be around 3-4kg|
 |4|Range of operating is 10 meters|
 ### Problem Defination Version 1.41:
-Design a manual seed sowing machine which should sow the seeds in straight path,tyres should be of rubber, machine should be battery based,the machine should be around 2-3ft in dimension and should weigh around 3-4kg,the range of operating the machine is 10 meters,finally the machine should be user friendly.
+Design a manual seed sowing machine which should sow the seeds in straight path,tyres should be of rubber, machine should be battery based,the machine should be around 2ft x 3ft in dimension and should weigh around 3-4kg,the range of operating the machine is 10 meters,finally the machine should be user friendly.
 ## 1.5 Identifying Clients Function:
 |SI.No|Functions|
 |-----|---------|
@@ -48,4 +48,4 @@ Design a manual seed sowing machine which should sow the seeds in straight path,
 |2|Sowing seeds at desired depth|
 |3|Sowing seeds of differnt shapes and size|
 ### 1.6 Problem Defination:
-We want to make seed sowing machine,the machine should be manual also we would like the machine to sow the seeds in straight path,it should have two lines for sowing the seeds in the soil and rubber tyres should be used,The function of the model is it should be completely based on battery type, it should sow the seeds in rows at desired depth and it should be able to sow the seeds of different size and shapes. So the requirements of our model are- The size of the seed sowing machine should be about 2-3ft in dimesion and should weigh around 3-4kg, the range of operating the machine is 10meters and should hold about 1-1.5kg of seeds in it and the overall budget of our model is within 5000.
+We want to make seed sowing machine,the machine should be manual also we would like the machine to sow the seeds in straight path,it should have two lines for sowing the seeds in the soil and rubber tyres should be used,The function of the model is it should be completely based on battery type, it should sow the seeds in rows at desired depth and it should be able to sow the seeds of different size and shapes. So the requirements of our model are- The size of the seed sowing machine should be about 2ft x 3ft in dimesion and should weigh around 3-4kg, the range of operating the machine is 10meters and should hold about 1-1.5kg of seeds in it and the overall budget of our model is within 5000.
