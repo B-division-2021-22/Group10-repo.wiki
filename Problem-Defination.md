@@ -13,8 +13,7 @@ Farmers require a seed sowing machine which sows seeds at a certain depth and in
 |8|What should be the size of the machine?|About 2 ft x 3 ft|Constraint|
 |9|What is the budget of the seed sowing machine?|within 5000|Constraint|
 |10|What should be the weight of the machine?|About 3-4 kg|Constraint|
-|11|What should be the range of operating the machine?|Around 10mtrs|Constraint|
-|12|What should be the capacity of storing seeds in machine?|Approximately 1-1.5kg|Constraint|
+|11|What should be the capacity of storing seeds in machine?|Approximately 1-1.5kg|Constraint|
 ## 1.2 BASIC SURVEY AND REQUIREMENTS
 Table 2:Observation from literature survey
 |SI .No| Observation from surveys |Requirements|
