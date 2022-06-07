@@ -30,7 +30,7 @@ Table 2:Observation from literature survey
 |2|Straight sowing pattern|
 |3|VF (Very High Flexion tyres)|
 |4|Battery based machine|
-### Problem Defination Version 1.1:
+### Problem Defination Version 1.31:
 Design a manual seed sowing machine,it should sow the seeds in straight pattern,should have tyres made up of conveyer and should work on battery,the machine should be user friendly.
 ## 1.4 Identify Constraints
 |SI.No|Constraints|
@@ -39,7 +39,7 @@ Design a manual seed sowing machine,it should sow the seeds in straight pattern,
 |2|Budget should be within 5000|
 |3|Machine should be around 3-4kg|
 |4|Range of operating is 10 meters|
-### Problem Defination Version 1.2:
+### Problem Defination Version 1.41:
 Design a manual seed sowing machine which should sow the seeds in straight path,tyres should be of VF type, machine should be battery based,the machine should be around 2-3ft in dimension and should weigh around 3-4kg,the range of operating the machine is 10 meters,finally the machine should be user friendly.
 ## 1.5 Identifying Clients Function:
 |SI.No|Functions|
