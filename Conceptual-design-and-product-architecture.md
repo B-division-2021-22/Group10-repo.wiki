@@ -8,7 +8,7 @@
 |5|Providing seed spacing|
 |6|To cover the seeds and compact the soil around it|
 ## 2.2 Function Tree
-|![WhatsApp Image 2022-06-05 at 6 20 09 PM](https://user-images.githubusercontent.com/105427364/172051629-e6f9af1b-8023-4f5f-90cd-583fcda15465.jpeg)|
+![c6c4dd83-f9bd-4c61-a328-61e9969cc865](https://user-images.githubusercontent.com/105427364/173495601-43f28f6c-9fe2-4c16-bca2-05aa37dcc03f.jpg)
 ## 2.3 Function Clustering
 |![WhatsApp Image 2022-06-05 at 6 23 12 PM](https://user-images.githubusercontent.com/105427364/172051381-4de19387-4f25-4ca1-b8d3-9d2011307b56.jpeg)|
 ## 2.4 Sub Systems Identified
