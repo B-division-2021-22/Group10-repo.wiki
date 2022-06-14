@@ -6,7 +6,6 @@
 |3|To place the seeds in the furrow|
 |4|Even distribution of seeds|
 |5|Providing seed spacing|
-|6|To cover the seeds and compact the soil around it|
 ## 2.2 Function Tree
 ![c6c4dd83-f9bd-4c61-a328-61e9969cc865](https://user-images.githubusercontent.com/105427364/173495601-43f28f6c-9fe2-4c16-bca2-05aa37dcc03f.jpg)
 ## 2.3 Function Clustering
