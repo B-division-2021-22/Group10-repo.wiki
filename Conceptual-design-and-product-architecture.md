@@ -31,8 +31,7 @@ Concept 2
 ![WhatsApp Image 2022-06-05 at 6 56 58 PM](https://user-images.githubusercontent.com/105427364/172053510-613698b9-5b3e-4852-8d8c-6074b084fe75.jpeg)
 ## 2.6.3
 Concept 3
-![WhatsApp Image 2022-06-05 at 6 56 58 PM (1)](https://user-images.githubusercontent.com/105427364/172053526-2878c885-6226-4d5b-87be-0f48f17c0d8a.jpeg)
-## 2.6.4
+![design3 o](https://user-images.githubusercontent.com/105427364/173494994-96e23925-93f4-4798-9907-4e05c29d91c4.jpg)
 Concept 4
 ![WhatsApp Image 2022-06-05 at 6 57 44 PM (1)](https://user-images.githubusercontent.com/105427364/172053554-d12f15db-f2ce-440f-aead-3bc07fe33a67.jpeg)
 
