@@ -10,7 +10,7 @@
 ## 2.2 Function Tree
 ![c6c4dd83-f9bd-4c61-a328-61e9969cc865](https://user-images.githubusercontent.com/105427364/173495601-43f28f6c-9fe2-4c16-bca2-05aa37dcc03f.jpg)
 ## 2.3 Function Clustering
-|![WhatsApp Image 2022-06-05 at 6 23 12 PM](https://user-images.githubusercontent.com/105427364/172051381-4de19387-4f25-4ca1-b8d3-9d2011307b56.jpeg)|
+![087b2f56-5057-4874-9ff9-e8447e1b4417](https://user-images.githubusercontent.com/105427364/173496261-83885131-7792-4a7d-9e86-a4f5e17cbf8e.jpg)
 ## 2.4 Sub Systems Identified
 1. Cultivator unit
 2. Seed storing unit
