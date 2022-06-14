@@ -1,5 +1,5 @@
 ## Need Statement:
-Farmers require a seed sowing machine which sows seeds at a certain depth and increases the seed sowing efficiency
+farmer wants a machine to sow seeds and sprinkle water automatically and autonomously
 ## 1.1 Question and Answer
 |SI.NO|QUESTIONS|ANSWERS|OBJECTIVE/FUNCTION/CONSTRAINT|
 |-----|---------|-------|-----------------------------|
