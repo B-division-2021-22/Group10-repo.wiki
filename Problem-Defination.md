@@ -26,9 +26,8 @@ Table 2:Observation from literature survey
 |------|-----------|
 |1|Semi-automatic sowing machine|
 |2|Straight sowing pattern|
-
-|4|Battery based machine|
-### Problem Definition Version 1.31:
+|3|Battery based machine|
+### Problem Definition Version 1.3.1:
 Design a Semi-automatic seed sowing machine,it should sow the seeds in straight pattern,should work on battery,the machine should be user friendly.
 ## 1.4 Identify Constraints
 |SI.No|Constraints|
