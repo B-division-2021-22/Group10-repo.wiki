@@ -1,5 +1,5 @@
 ## Need Statement:
-farmer wants a machine to sow seeds and sprinkle water automatically and autonomously.
+Farmer wants a machine to sow seeds and sprinkle water automatically and autonomously.
 ## 1.1 Question and Answer
 |SI.NO|QUESTIONS|ANSWERS|OBJECTIVE/FUNCTION/CONSTRAINT|
 |-----|---------|-------|-----------------------------|
