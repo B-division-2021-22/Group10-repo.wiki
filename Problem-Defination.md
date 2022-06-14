@@ -35,7 +35,7 @@ Design a Semi-automatic seed sowing machine,it should sow the seeds in straight 
 |1|Machine dimension should be 3ft x 2ft x3ft|
 |2|Budget should be within 3500|
 |3|Machine should be around 3-4kg|
-### Problem Defination Version 1.41:
+### Problem Defination Version 1.4.1:
 Design a manual seed sowing machine which should sow the seeds in straight path,tyres should be of rubber, machine should be battery based,the machine should be  3x2x3 ft in dimension and should weigh around 3-4kg,finally the machine should be user friendly.
 ## 1.5 Identifying Clients Function:
 |SI.No|Functions|
