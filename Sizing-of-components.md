@@ -29,7 +29,7 @@ using 4 wheels=0.35kg
 
 Torque=0.35*3.4
 
-Torque=1.2
+Torque=1.2kg/cm
 
 N=100rpm
 
