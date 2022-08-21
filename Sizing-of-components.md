@@ -31,5 +31,7 @@ Torque=0.35*3.4
 
 Torque=1.2
 
+N=100rpm
+
 
 
