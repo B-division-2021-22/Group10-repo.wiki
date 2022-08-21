@@ -1,5 +1,6 @@
-->Volume of Acrylic sheets
+## Motor selection
 
+Dimensions of arcylic sheet
 l=40cm,b35cm,w=0.5cm
 
 ρ=40x35x0.5
