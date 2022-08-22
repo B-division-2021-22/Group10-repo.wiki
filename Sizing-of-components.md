@@ -34,4 +34,12 @@ Torque=1.2kg/cm
 N=100rpm
 
 
+##Power Calculation:
 
+Power=VxI
+ 
+Power= 300mA X 1.5                             (Where 1.5 is power of safety)
+
+     = 300mA x 4 x1.5@12V                       (Where 4 is number of motor)
+
+     = 1.8A@12V
