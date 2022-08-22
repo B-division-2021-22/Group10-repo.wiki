@@ -34,7 +34,7 @@ Torque=1.2kg/cm
 N=100rpm
 
 
-##Power Calculation:
+## Power Calculation:
 
 Power=VxI
  
