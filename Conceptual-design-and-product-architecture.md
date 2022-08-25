@@ -2,16 +2,15 @@
 |SI.NO|Functions|
 |-----|---------|
 |1|Carry/Hold the seeds|
-|2|Creating a path for the seeds|
-|3|To place the seeds in the furrow|
-|4|Even distribution of seeds|
-|5|Providing proper seed spacing|
+|2|To place the seeds in the furrow|
+|3|Even distribution of seeds|
+|4|Providing proper seed spacing|
 ## 2.2 Function Tree
 ![c6c4dd83-f9bd-4c61-a328-61e9969cc865](https://user-images.githubusercontent.com/105427364/173495601-43f28f6c-9fe2-4c16-bca2-05aa37dcc03f.jpg)
 ## 2.3 Function Clustering
 ![087b2f56-5057-4874-9ff9-e8447e1b4417](https://user-images.githubusercontent.com/105427364/173496261-83885131-7792-4a7d-9e86-a4f5e17cbf8e.jpg)
 ## 2.4 Sub Systems Identified
-1. Cultivator unit
+1. Mechanism unit
 2. Seed storing unit
 3. User interface unit
 ## 2.5 Establishing means Morphological chart
