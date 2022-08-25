@@ -6,9 +6,9 @@
 |3|Even distribution of seeds|
 |4|Providing proper seed spacing|
 ## 2.2 Function Tree
-![c6c4dd83-f9bd-4c61-a328-61e9969cc865](https://user-images.githubusercontent.com/105427364/173495601-43f28f6c-9fe2-4c16-bca2-05aa37dcc03f.jpg)
+![WhatsApp Image 2022-08-25 at 10 12 29 PM](https://user-images.githubusercontent.com/105427364/186723833-0f8e1753-80f2-4419-82a6-bd4921de132c.jpeg)
 ## 2.3 Function Clustering
-![087b2f56-5057-4874-9ff9-e8447e1b4417](https://user-images.githubusercontent.com/105427364/173496261-83885131-7792-4a7d-9e86-a4f5e17cbf8e.jpg)
+![WhatsApp Image 2022-08-25 at 10 28 43 PM](https://user-images.githubusercontent.com/105427364/186727291-68ebffc6-c446-44e7-af63-c6741ed1c4c2.jpeg)
 ## 2.4 Sub Systems Identified
 1. Mechanism unit
 2. Seed storing unit
