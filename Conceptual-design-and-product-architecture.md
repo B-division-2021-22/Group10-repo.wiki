@@ -18,7 +18,7 @@
 |-----|-------------|------|------|
 |1|Hold the seeds|Box Container|Cylindrical|
 |2|Machine movement|DC Motors|Belt Drive|
-|3|Dispensing the Seeds|Wheel|Belt Drive|
+|3|Dispensing the Seeds|Wheel|Pipe|
 ## 2.6 Concept Generation
 ## 2.6.1 
 Concept 1 
