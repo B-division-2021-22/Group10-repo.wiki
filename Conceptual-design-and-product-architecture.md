@@ -14,12 +14,11 @@
 2. Seed storing unit
 3. User interface unit
 ## 2.5 Establishing means Morphological chart
-|Sr.no|Sub functions|Mean 1|Mean 2|Mean 3|
-|-----|-------------|------|------|------|
-|1|Hold the seeds|Manually|Funnel|Cylindrical|
-|2|Dig the hole|Dutch hoe|Hoe|Soil knife|
-|3|Seed spacing|Manually|Sensors|Conveyer Belt|
-|4|Machine movement|Semi controlled|Automated|Manually|
+|Sr.no|Sub functions|Mean 1|Mean 2|
+|-----|-------------|------|------|
+|1|Hold the seeds|Box Container|Cylindrical|
+|2|Machine movement|DC Motors|Belt Drive|
+|3|Dispensing the Seeds|Wheel|Belt Drive|
 ## 2.6 Concept Generation
 ## 2.6.1 
 Concept 1 
