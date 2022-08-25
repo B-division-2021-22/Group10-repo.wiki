@@ -10,7 +10,7 @@ Farmer wants a machine to sow seeds automatically.
 |5|How do you want your seeds to be sowed?|It should sow the seeds at desired depth|Function|
 |6|How should we design the machine?|It should be able to sow the seeds of different size and shape|Function|
 |7|What should be the size of the machine?|3x2x3 ft in dimension|Constraint|
-|8|What is the budget of the seed sowing machine?|Within 3500|Constraint|
+|8|What is the budget of the seed sowing machine?|Within Rs3500|Constraint|
 |9|What should be the weight of the machine?|About 1kg -2 kg|Constraint|
 |10|What should be the capacity of storing seeds in machine?|500gm-600gm|Constraint|
 ## 1.2 BASIC SURVEY AND REQUIREMENTS
