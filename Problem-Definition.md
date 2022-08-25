@@ -18,7 +18,7 @@ Table 2:Observation from literature survey
 |SI .No| Observation from surveys |Requirements|
 |------|--------------------------|------------|
 |1|Weight of the machine |It should be easy to carry and portable|
-|2|Cost|within 3500|
+|2|Cost|within Rs3500|
 |3|Materials to be used| Materials used should sustainable|
 |4|Machine Design |The machine should be user friendly|
 ## 1.3 Identifying Client's Objective
@@ -33,7 +33,7 @@ Design a Semi-automatic seed sowing machine,it should sow the seeds in straight 
 |SI.No|Constraints|
 |-----|-----------|
 |1|Machine dimension should be 3ft x 2ft x3ft|
-|2|Budget should be within 3500rs|
+|2|Budget should be within Rs3500|
 |3|Machine should be around 1kg- 2kg|
 ### Problem Definition Version 1.4.1:
 Design an automatic or a semi-automatic seed sowing machine which should sow the seeds in straight path, machine should be battery based,the machine should be  3x2x3 ft in dimension and should weigh around 1kg - 2kg,finally the machine should be user friendly.
